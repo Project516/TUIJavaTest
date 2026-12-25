@@ -31,13 +31,3 @@ Or use the convenience script:
 ```sh
 ./test.sh
 ```
-
-## Project structure
-
-```
-app/
-  build.gradle          Application, Shadow, and Spotless config
-  src/main/java/dev/project516/TUIJavaTest/
-    Main.java           Entry point, sets up Lanterna GUI
-settings.gradle        Root project settings
-```
